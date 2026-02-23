@@ -1,0 +1,14 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.user
+*.suo
+*.vscode
+*.log
+*.bak
+*.DS_Store
+*.exe
+*.dll
